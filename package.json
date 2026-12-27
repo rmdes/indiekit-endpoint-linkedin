@@ -1,7 +1,7 @@
 {
   "name": "@rmdes/indiekit-endpoint-linkedin",
-  "version": "1.0.8",
-  "description": "LinkedIn OAuth 2.0 endpoint for Indiekit — handles token acquisition through the UI",
+  "version": "1.0.9",
+  "description": "Retired: use @rmdes/indiekit-syndicator-linkedin 1.1.0 or later",
   "type": "module",
   "main": "index.js",
   "exports": "./index.js",
